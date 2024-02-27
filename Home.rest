@@ -1,0 +1,15 @@
+Welcome to the intel-extension-for-pytorch wiki!
+
+Setting up build
+
+Install miniconda and python 3.9
+
+    clone --recurse-submodules <ipex URL> -b xpu_main
+    cd intel-extension-for-pytorch
+
+    # custom pytorch
+    no_proxy=intel.com pip install http://mlpc.intel.com/downloads/gpu-new/validation/IPEX/nightly/PVC/UBUNTU/IPEX_20240227/torch-2024.01.26.2f3017f60a-cp39-cp39-linux_x86_64.whl
+    conda install numpy
+    sudo apt install libopenmpi-dev
+    USE_CUDA=0 python setup.py clean && USE_CUDA=0 python setup.py develop
+    # expects l0 to be installed
