@@ -2,7 +2,7 @@ Welcome to the intel-extension-for-pytorch wiki!
 
 Setting up build
 
-Install miniconda and python 3.9
+Install miniconda and python 3.9::
 
     clone --recurse-submodules <ipex URL> -b xpu_main
     cd intel-extension-for-pytorch
